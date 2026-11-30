@@ -9,7 +9,7 @@ description: Initialize or update a repository's Agent collaboration workflow by
 
 ## 选择操作
 
-- 用户要求初始化、补齐或升级目标仓库的流程时，读 [初始化与升级](references/initialization.md)，用 `assets/project/` 里的模板，按照目标项目实际情况生成文档。
+- 用户要求初始化、补齐或升级目标仓库的流程时，读 [初始化与升级](references/initialization.md)，用 `assets/project/` 里的模板，按照目标项目实际情况生成文档。初始化时先确认用户是否启用代码注释规则，有该项目的明确选择时沿用。
 - 用户要求规划、实施或验收具体任务时，先读目标项目已有的规则和相关指南。按项目已采用的流程操作，沿用用户指定的计划；具体任务无须附带初始化或升级。仓库尚无这套流程时，可在用户要求的范围内参考[计划模板](assets/project/agent-context/plan-template.md)。
 
 ## 计划如何接力
